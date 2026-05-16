@@ -1,0 +1,133 @@
+{
+  "rootNodes": ["artboard-1"],
+  "nodes": {
+    "artboard-1": {
+      "id": "artboard-1",
+      "type": "artboard",
+      "name": "Instagram Post",
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1080,
+      "nx": 0,
+      "ny": 0,
+      "nw": 1,
+      "nh": 1,
+      "children": ["background", "product", "headline", "discount-badge", "offer-text"],
+      "data": {
+        "backgroundColor": "#1a1a2e"
+      },
+      "style": {}
+    },
+    "background": {
+      "id": "background",
+      "type": "image",
+      "name": "Background.png",
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1080,
+      "nx": 0,
+      "ny": 0,
+      "nw": 1,
+      "nh": 1,
+      "data": {
+        "src": "https://images.unsplash.com/photo-1557683316-973673baf926?w=1080"
+      },
+      "style": {
+        "visual": { "opacity": 0.6 }
+      }
+    },
+    "product": {
+      "id": "product",
+      "type": "image",
+      "name": "Product.png",
+      "x": 290,
+      "y": 200,
+      "width": 500,
+      "height": 500,
+      "nx": 0.268,
+      "ny": 0.185,
+      "nw": 0.463,
+      "nh": 0.463,
+      "data": {
+        "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+      },
+      "style": {
+        "visual": { "opacity": 1 }
+      }
+    },
+    "headline": {
+      "id": "headline",
+      "type": "text",
+      "name": "Headline",
+      "x": 100,
+      "y": 750,
+      "width": 880,
+      "height": 80,
+      "nx": 0.092,
+      "ny": 0.694,
+      "nw": 0.815,
+      "nh": 0.074,
+      "data": {
+        "content": "Luxury Comfort, Surprisingly Attainable"
+      },
+      "style": {
+        "visual": {
+          "fontSize": 52,
+          "color": "#ffffff",
+          "fontWeight": "bold",
+          "textAlign": "center"
+        }
+      }
+    },
+    "discount-badge": {
+      "id": "discount-badge",
+      "type": "shape",
+      "name": "Discount Badge",
+      "x": 860,
+      "y": 60,
+      "width": 160,
+      "height": 160,
+      "nx": 0.796,
+      "ny": 0.055,
+      "nw": 0.148,
+      "nh": 0.148,
+      "data": {
+        "content": "20% OFF",
+        "shape": "circle"
+      },
+      "style": {
+        "visual": {
+          "fill": "#ff4757",
+          "color": "#ffffff",
+          "fontSize": 28,
+          "fontWeight": "bold"
+        }
+      }
+    },
+    "offer-text": {
+      "id": "offer-text",
+      "type": "text",
+      "name": "Offer Text",
+      "x": 100,
+      "y": 860,
+      "width": 880,
+      "height": 50,
+      "nx": 0.092,
+      "ny": 0.796,
+      "nw": 0.815,
+      "nh": 0.046,
+      "data": {
+        "content": "Limited time offer — Shop now"
+      },
+      "style": {
+        "visual": {
+          "fontSize": 28,
+          "color": "#ffd700",
+          "textAlign": "center"
+        }
+      }
+    }
+  }
+}
